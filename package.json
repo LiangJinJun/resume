@@ -7,7 +7,7 @@
   },
   "devDependencies": {
     "chalk": "^5.3.0",
-    "compressing": "^1.10.0",
+    "compressing": "^1.10.4",
     "inquirer": "^9.2.11",
     "node-ssh": "^13.1.0",
     "ora": "^7.0.1",
